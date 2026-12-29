@@ -1,7 +1,6 @@
 # 👩‍💼 Employee Attrition Prediction Using Stacking Classifier
 
-**Author:** Adrija Kundu  
-**Course:** B.Tech CSE, 5th Semester
+**BY:** Adrija Kundu , B.Tech CSE, 5th Semester
 
 ## 📌 Overview
 Employee attrition costs an organisation money in hiring and training, delays work and takes experience out of teams. This project predicts whether an employee is likely to leave, so that retention steps can be taken early. It combines in-depth exploratory analysis with stacking and other ensemble models.
